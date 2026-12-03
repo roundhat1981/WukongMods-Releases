@@ -1,0 +1,4 @@
+[
+  {"name":"PlayerInfo","version":"0.1.8","files":["PlayerInfo.dll","PlayerInfo.ini"]},
+  {"name":"ChangeBuild","version":"0.12.4","files":["ChangeBuild.dll"]}
+]
